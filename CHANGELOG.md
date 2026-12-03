@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-03)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`210954f`](https://github.com/stdlib-js/stdlib/commit/210954f18e29de4259938cdc5c81caeb74e6992d) - **docs:** fix README equation in `stats/base/dists/logistic/entropy` [(#16230)](https://github.com/stdlib-js/stdlib/pull/16230) _(by Prashant Kumar Yadav)_
 -   [`e8d99e1`](https://github.com/stdlib-js/stdlib/commit/e8d99e1d5634b4080f95e70e42bab0e93961493a) - **test:** migrate `stats/base/dists/logistic/entropy` to ULP-based assertions [(#14218)](https://github.com/stdlib-js/stdlib/pull/14218) _(by Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -30,10 +31,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   Shubham
 
 </section>
