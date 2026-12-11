@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-03)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`210954f`](https://github.com/stdlib-js/stdlib/commit/210954f18e29de4259938cdc5c81caeb74e6992d) - **docs:** fix README equation in `stats/base/dists/logistic/entropy` [(#16230)](https://github.com/stdlib-js/stdlib/pull/16230) _(by Prashant Kumar Yadav)_
 -   [`e8d99e1`](https://github.com/stdlib-js/stdlib/commit/e8d99e1d5634b4080f95e70e42bab0e93961493a) - **test:** migrate `stats/base/dists/logistic/entropy` to ULP-based assertions [(#14218)](https://github.com/stdlib-js/stdlib/pull/14218) _(by Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
